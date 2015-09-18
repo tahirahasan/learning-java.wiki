@@ -1,0 +1,73 @@
+Q#1? what is an object in java?
+ans:object represent an entity in real word such as person thing or concept.Properties: Properties are the characteristics of an object.For examples,the properties of an object Person can be as follows: * Name * Age
+Object - Objects have states and behaviors. Example: A dog has states - color, name, breed as well as behaviors -wagging, barking, eating. An object is an instance of a class.
+
+a simple is example is given blow:
+
+public class dog{
+   String breed;
+   int ageC
+   String color;
+
+   void barking(){
+   }
+   
+   void hungry(){
+   }
+   
+   void sleeping(){
+   }
+}
+Q#2:what is class?
+ans:class is known as collection of objects and properties. A class can be defined as a template/blue print that describes the behaviors/states that object of its type support.
+a class can have two veriable
+
+
+Local variables: Variables defined inside methods, constructors or blocks are called local variables. The variable will be declared and initialized within the method and the variable will be destroyed when the method has completed.
+
+Instance variables: Instance variables are variables within a class but outside any method. These variables are initialized when the class is instantiated. Instance variables can be accessed from inside any method, constructor or blocks of that particular class.
+Class variables: Class variables are variables declared with in a class, outside any method, with the static public class Dog{
+
+String breed;
+
+int ageC
+
+String color;
+
+void barking(){
+
+}
+
+void hungry(){
+
+}
+
+void sleeping(){
+
+}
+
+Q#3 difference between class and object in java?
+ans:
+1: Object is an instance of a class while a class is a blueprint from which objects are created.
+2::. object is entity like Pen,Bike,Cat,dog etc..and class is a group of same entities or objects.
+3. Object has a life span while class has no life span.
+4. Class has logical existence while object has physical existence.
+5. 5-Memory space is not allocated when class is created.memory space is allocated when objects are created.
+6. Definition of class is created once while definition of object created many time as we require.
+Q#4:what is difference between preemptive and non preemptive?
+  Primitive data types are the data types that are defined by programming language.
+  *  byte
+  * short
+  * int
+  * long
+  * float
+  * double
+  * char
+  * boolean
+   are primitive data types.
+
+Non primitive data types are the data types that is defined by programmer.in java non primitive data types are simply called objects because they are created.
+
+ memory is allocated to the variables of primitive data type at the time of declaration. Non primitive like array,objects that are defined by programmer and are allocated memory dynamically using new operator.
+
+ Primitive values returned primitive values while non primitive returned adderess.
